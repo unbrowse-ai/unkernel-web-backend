@@ -16,6 +16,11 @@ export const DEFAULT_ALLOWED_HEADERS = [
   "accept",
   "x-device-id",
   "idempotency-key",
+  "user-agent",
+  "x-api-key",
+  "anthropic-version",
+  "anthropic-beta",
+  "referer",
 ];
 
 export function isNullBodyStatus(status) {
