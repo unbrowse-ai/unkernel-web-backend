@@ -1,0 +1,40 @@
+{
+  "name": "@unbrowse/unkernel-web-backend",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Drop-in zero-cost browser backend powered by pithings/unkernel. Cloudflare Containers, Daytona/E2B Sandbox, and tRPC-style RPC APIs that run in your users' browser tabs for $0.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unbrowse-ai/unkernel-web-backend.git"
+  },
+  "keywords": [
+    "unkernel",
+    "wasm",
+    "sandbox",
+    "cloudflare-containers",
+    "daytona",
+    "e2b",
+    "trpc",
+    "bun",
+    "sqlite",
+    "browser-backend",
+    "unbrowse"
+  ],
+  "exports": {
+    ".": "./src/index.mjs",
+    "./sqlite-shim": "./src/sqlite-shim.mjs",
+    "./rpc-tunnel": "./src/rpc-tunnel.mjs",
+    "./node-fetch-bridge": "./src/node-fetch-bridge.mjs",
+    "./bun-serve-shim": "./src/bun-serve-shim.mjs",
+    "./cloudflare-edge": "./src/cloudflare-edge.mjs",
+    "./dropin-adapters": "./src/dropin-adapters.mjs",
+    "./browser-boot": "./src/browser-boot.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-sqlite --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "unkernel": "0.3.0-261211-8c60aa6"
+  }
+}
